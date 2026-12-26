@@ -65,7 +65,7 @@ jobs:
       # The image reads the file on standard input instead. Renovate moves the pin (renovate.json).
       - name: "🔍 Lint Dockerfile"
         env:
-          HADOLINT_IMAGE: hadolint/hadolint:v2.15.1@sha256:32dac94127fd60b7b7e3fbfc65e1383b9b5e25c9bfd7b8536de7a539fe68a12d
+          HADOLINT_IMAGE: hadolint/hadolint:v2.17.0@sha256:fcfb13bca1f605f3eb57d6afe57feb3451d1d4cbdfee1d3bdeeb3e7275b0f569
         run: docker run --rm -i "$HADOLINT_IMAGE" hadolint --failure-threshold warning - < "NIH Extractor/Dockerfile"
       - name: "🧰 Set up QEMU"
         uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1 # v4.4.0
